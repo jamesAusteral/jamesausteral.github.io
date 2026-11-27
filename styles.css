@@ -109,7 +109,8 @@ h1 {
   color: var(--text);
 }
 
-a:focus-visible {
+a:focus-visible,
+.language-toggle:focus-visible {
   outline: 2px solid var(--link);
   outline-offset: 4px;
 }
@@ -150,6 +151,50 @@ h2 {
   color: var(--muted);
   font-size: 1rem;
   line-height: 1.6;
+}
+
+.reading-page {
+  position: relative;
+  max-width: none;
+}
+
+.reading-page > :not(.language-toggle) {
+  max-width: 42rem;
+}
+
+.reading-page h1 {
+  padding-inline-end: 6rem;
+}
+
+.language-toggle {
+  position: absolute;
+  inset-block-start: -0.25rem;
+  inset-inline-end: 0;
+  min-block-size: 2rem;
+  padding: 0.2rem 0.65rem;
+  border: 1px solid var(--border);
+  border-radius: 0.3rem;
+  background: var(--background);
+  color: var(--muted);
+  font: inherit;
+  font-size: 0.875rem;
+  cursor: pointer;
+}
+
+.language-toggle:hover {
+  color: var(--text);
+}
+
+.reading-title-en {
+  margin-inline-start: 0.5rem;
+  font-weight: 400;
+}
+
+.reading-entry .translation-credit {
+  margin-block-end: 0.55rem;
+  padding-inline-end: 6rem;
+  color: var(--muted);
+  font-size: 0.9375rem;
 }
 
 .reading-entry h1 {

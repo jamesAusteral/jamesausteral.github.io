@@ -1,37 +1,40 @@
 <!doctype html>
-<html lang="en">
+<html lang="zh-Hans">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Reading records, reflections, and essays by Yunhan Zhong.">
   <title>Reading / Essay · Yunhan Zhong</title>
   <link rel="stylesheet" href="../styles.css">
+  <script src="./language.js" defer></script>
 </head>
 <body>
   <div class="site-layout">
-    <nav class="sidebar" aria-label="Main navigation">
+    <nav class="sidebar" aria-label="Main navigation" lang="en">
       <a href="../index.html">About</a>
       <a href="../projects/index.html">Projects</a>
       <a href="../notes/index.html">Notes</a>
       <a href="./index.html" aria-current="page">Reading / Essay</a>
     </nav>
 
-    <main class="page" id="main">
-      <h1>Reading / Essay</h1>
-      <p>Notes on books and films, along with occasional essays.</p>
+    <main class="page reading-page" id="main">
+      <button class="language-toggle" type="button" lang="en" hidden>English</button>
+      <h1 lang="en">Reading / Essay</h1>
+      <p>这里记录我的读书、观影感想，也会放一些随笔。<br>
+        <span lang="en">Notes on books and films, along with occasional essays.</span></p>
 
       <ul class="item-list">
         <li lang="zh-Hans">
-          <a href="./love-in-a-fallen-city.html">倾城之恋</a>
-          <p><time datetime="2026-10-06">2026-10-06</time> · 阅读 · 张爱玲</p>
+          <a href="./love-in-a-fallen-city.html">倾城之恋 <span class="reading-title-en" lang="en">Love in a Fallen City</span></a>
+          <p><time datetime="2026-10-06">2026-10-06</time> · 阅读 / <span lang="en">Book</span> · 张爱玲 / <span lang="en">Eileen Chang</span></p>
         </li>
         <li lang="zh-Hans">
-          <a href="./one-day.html">一日</a>
-          <p><time datetime="2026-07-21">2026-07-21</time> · 观影</p>
+          <a href="./one-day.html">一日 <span class="reading-title-en" lang="en">One Day</span></a>
+          <p><time datetime="2026-07-21">2026-07-21</time> · 观影 / <span lang="en">Film</span></p>
         </li>
         <li lang="zh-Hans">
-          <a href="./paris-night-travelers.html">巴黎夜旅人</a>
-          <p><time datetime="2026-07-15">2026-07-15</time> · 观影</p>
+          <a href="./paris-night-travelers.html">巴黎夜旅人 <span class="reading-title-en" lang="en">The Passengers of the Night</span></a>
+          <p><time datetime="2026-07-15">2026-07-15</time> · 观影 / <span lang="en">Film</span></p>
         </li>
       </ul>
     </main>
