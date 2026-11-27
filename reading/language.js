@@ -14,7 +14,7 @@ function readPreference() {
 function showLanguage(preference) {
   language = preference;
   const isEnglish = language === "en";
-  toggle.textContent = isEnglish ? "中文" : "English";
+  toggle.dataset.activeLanguage = language;
   toggle.lang = isEnglish ? "zh-Hans" : "en";
   toggle.setAttribute("aria-label", isEnglish ? "切换影评和书评为中文" : "Read reviews in English");
 

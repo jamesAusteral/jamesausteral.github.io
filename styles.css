@@ -170,7 +170,8 @@ h2 {
   position: absolute;
   inset-block-start: -0.25rem;
   inset-inline-end: 0;
-  min-block-size: 2rem;
+  inline-size: 4.25rem;
+  block-size: 2rem;
   padding: 0.2rem 0.65rem;
   border: 1px solid var(--border);
   border-radius: 0.3rem;
@@ -183,6 +184,18 @@ h2 {
 
 .language-toggle:hover {
   color: var(--text);
+}
+
+.language-toggle span {
+  display: inline-block;
+  inline-size: 1.125rem;
+  text-align: center;
+}
+
+.language-toggle[data-active-language="en"] [data-language="en"],
+.language-toggle[data-active-language="zh-Hans"] [data-language="zh-Hans"] {
+  color: var(--text);
+  font-weight: 700;
 }
 
 .reading-title-en {
